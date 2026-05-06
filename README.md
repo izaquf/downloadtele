@@ -37,10 +37,10 @@ Commands
         --ns    Delete session after execution
 
 Examples
-        python downloadtele.py -id 999 -hash 999 -lgc
-        python downloadtele.py -id 999 -hash 999 -lgc --ns
-        python downloadtele.py -id 999 -hash 999 -gc -100999
-        python downloadtele.py -id 999 -hash 999 -gc -100999 --p "./name"
-        python downloadtele.py -id 999 -hash 999 -gc -100999 --ns
+        python3 downloadtele.py -id 999 -hash 999 -lgc
+        python3 downloadtele.py -id 999 -hash 999 -lgc --ns
+        python3 downloadtele.py -id 999 -hash 999 -gc -100999
+        python3 downloadtele.py -id 999 -hash 999 -gc -100999 --p "./name"
+        python3 downloadtele.py -id 999 -hash 999 -gc -100999 --ns
 </b>
 </pre>
