@@ -14,7 +14,7 @@ cd downloadtele.py
 **dependências**
 
 ```bash
-        pip install telethon tabulate
+pip install telethon tabulate
 
 ```
 
